@@ -28,6 +28,12 @@ Before soldering everything onto the compact Zero PCB, I designed and tested the
 
 ---
 
+https://github.com/user-attachments/assets/1c3a4408-8efb-4fde-9cc5-af6cb5502bfd
+
+
+https://github.com/user-attachments/assets/cb7bec74-b133-4382-a0f6-7612b6c1a252
+
+
 ## ✨ Key Features
 
 * **100% Analog & Microcontrollerless:** Generates a smooth triangular wave using an **LM358 Dual Op-Amp** to fade the LEDs in and out naturally.
